@@ -6,8 +6,8 @@ require "rbtrace_extended/version"
 Gem::Specification.new do |spec|
   spec.name          = "rbtrace_extended"
   spec.version       = RbtraceExtended::VERSION
-  spec.authors       = ["Clint Modien"]
-  spec.email         = ["cmodien@gmail.com"]
+  spec.authors       = ["clintmod"]
+  spec.email         = ["188043+clintmod@users.noreply.github.com"]
 
   spec.summary       = "require's rbtrace and optionally requires objspace and calls ObjectSpace.trace_object_allocations_start"
   spec.homepage      = "https://github.com/clintmod/rbtrace_extended"
